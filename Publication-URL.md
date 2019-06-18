@@ -1,0 +1,1 @@
+https://cookingplan.azurewebsites.net/
